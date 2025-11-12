@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Currículum - Morales Quiñones Zabdiel Javier</title>
+  <meta name="description" content="Currículum web - ejemplo para entregar Parcial 3" />
+  <style>
+    :root{
+      --green-1:#be00cc;
+      --green-2:#ad94b2;
+      --card-bg: #ffffffcc;
+      --maxw:1100px;
+      --radius:12px;
+      --shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(135deg, var(--green-1), var(--green-2));
+      color:#162023;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:40px 16px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      background:transparent;
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:28px;
+      align-items:start;
+    }
+    /* left content (principal) */
+    .left{
+      background:var(--card-bg);
+      border-radius:var(--radius);
+      padding:26px;
+      box-shadow:var(--shadow);
+    }
+    .hero{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      margin-bottom:18px;
+    }
+    .profile-photo{
+      width:150px;
+      height:150px;
+      border-radius:14px;
+      overflow:hidden;
+      flex-shrink:0;
+      box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    }
+    .profile-photo img{width:100%;height:100%;object-fit:cover;display:block}
+    .hero h1{margin:0;font-size:22px}
+    .hero p{margin:4px 0 0;color:#3a4a3a}
+    .section{margin-top:14px}
+    .section h2{font-size:18px;margin:0 0 8px}
+    .info-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+    .card{
+      background:#fff;
+      border-radius:10px;
+      padding:12px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.04);
+    }
+    .skills {display:flex;gap:8px;flex-wrap:wrap}
+    .pill{background:#eef7ea;padding:6px 10px;border-radius:999px;font-size:13px;color:#2d5b20}
+    /* gallery */
+    .gallery{display:flex;gap:8px;flex-wrap:wrap}
+    .gallery img{width:calc(33.333% - 5.333px);border-radius:8px;object-fit:cover;height:120px}
+    /* video */
+    .video-wrapper{position:relative;padding-top:56.25%;border-radius:8px;overflow:hidden}
+    .video-wrapper iframe, .video-wrapper video{
+      position:absolute;left:0;top:0;width:100%;height:100%;
+    }
+    /* right sidebar */
+    .right{
+      background:var(--card-bg);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow:var(--shadow);
+      height:fit-content;
+    }
+    .right h3{margin:0 0 10px}
+    .links a{
+      display:inline-block;margin-right:8px;margin-bottom:8px;padding:8px 12px;background:#fff;border-radius:8px;text-decoration:none;color:#163a16;box-shadow:0 3px 10px rgba(0,0,0,0.04)
+    }
+    footer{margin-top:18px;color:#2f5130;font-size:13px}
+    /* responsive */
+    @media (max-width:980px){
+      .container{grid-template-columns:1fr}
+      .gallery img{width:calc(50% - 6px)}
+    }
+    @media (max-width:520px){
+      .gallery img{width:100%}
+      .hero{flex-direction:row}
+      .profile-photo{width:110px;height:110px}
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <section class="left" aria-labelledby="title">
+      <div class="hero">
+        <div class="profile-photo" aria-hidden="true">
+          <!-- Imagen local -->
+          <img src="img/1.png" alt="Foto de perfil">
+        </div>
+        <div>
+          <h1 id="title">Morales Quiñones Zabdiel Javier</h1>
+          <p>Desarrollador web | Estudiante | Especialidad en tecnologías web</p>
+          <p style="margin-top:8px;color:#2b5b30"><strong>Objetivo:</strong> Creación de sistemas orientados a la gestión y control, busco aplicar mis conocimientos en desarrollo web y móvil, así como en bases de datos, para diseñar soluciones eficientes que optimicen procesos empresariales.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Información personal</h2>
+        <div class="info-list">
+          <div class="card">
+            <strong>Teléfono:</strong><br> +52 618 116 3366
+          </div>
+          <div class="card">
+            <strong>Email:</strong><br> <a href="mailto:zabdiel_3041220173@utd.edu.mx">zabdiel_3041220173@utd.edu.mx</a>
+          </div>
+          <div class="card">
+            <strong>Ubicación:</strong><br> Durango, Prol. Francisco Villa 5 de Mayo Dgo
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Educación</h2>
+        <div class="card">
+          <strong>UNIVERSIDAD TECNOLÓGICA DE DURANGO</strong> — Tecnologías de la Información (2022 - presente).<br>
+          Cursos: Programación web, bases de datos, seguridad básica.
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Habilidades</h2>
+        <div class="card skills">
+          <span class="pill">HTML</span>
+          <span class="pill">CSS</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">PHP</span>
+          <span class="pill">MySQL / MariaDB</span>
+          <span class="pill">Git / GitHub</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Galería</h2>
+        <div class="gallery" aria-label="Galería de imágenes">
+          <img src="img/2.jpg" alt="">
+          <img src="img/3.jpg" alt="">
+          <img src="img/4.jpg" alt="">
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Video corto</h2>
+        <div class="video-wrapper">
+          <!-- Video embebido -->
+          <iframe src="https://www.youtube.com/embed/nNn8HUPsrDE" title="Video de presentación" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Experiencia</h2>
+        <div class="card">
+          <strong>Prácticas — Taller de software local</strong><br>
+          2023 - 2024. Apoyo en el desarrollo de módulos de registro y visualización (PHP, MySQL). Documentación y control de versiones con Git.
+        </div>
+      </div>
+
+    </section>
+
+    <aside class="right" aria-labelledby="sidebar-title">
+      <h3 id="sidebar-title">Contacto y enlaces</h3>
+
+      <div class="links">
+        <a href="https://www.linkedin.com/in/zabdiel-javier-morales-qui%C3%B1ones-8112a0264?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app " target="_blank">LinkedIn</a>
+        <a href="https://github.com/JavierMQ324" target="_blank">GitHub</a>
+        <a href="https://tu-portfolio.example.com" target="_blank">Portafolio</a>
+      </div>
+
+      <div style="margin-top:12px">
+        <h4>Descargar CV</h4>
+        <!-- Enlace local -->
+        <a class="links" href="Morales Quiñones Zabdiel Javier.pdf" download style="display:inline-block;margin-top:8px;padding:10px 14px;border-radius:8px;background:#fff;text-decoration:none;color:#163a16">
+          Descargar CV (PDF)
+        </a>
+      </div>
+
+    <div style="margin-top:14px">
+        <h4>Datos extra</h4>
+        <p class="card" style="margin:0;padding:10px">
+          <strong>Idiomas:</strong><br> Español (nativo), Inglés (intermedio).
+        </p>
+      </div>
+
+      <div style="margin-top:14px">
+        <button id="marcar" style="padding:10px 14px;border-radius:8px;border:0;background:#b705bd;color:#fff;cursor:pointer">Marcar como completado</button>
+        <p id="msg" style="margin-top:8px;font-size:13px;color:#5c004c;display:none">Actividad lista para entregar.</p>
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    // Pequeña interacción: marcar como completado
+    document.getElementById('marcar').addEventListener('click', function(){
+      const msg = document.getElementById('msg');
+      msg.style.display = 'block';
+      this.textContent = 'Completado ✓';
+      this.disabled = true;
+    });
+  </script>
+</body>
+</html>
